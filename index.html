@@ -29,6 +29,71 @@ main{padding-top:16px}.hero{display:block;min-height:0}.hero-main{min-height:260
 .catalog-tools input{background:#fff;border-color:#ded8de;color:#17131a}.grid{gap:12px}.card{background:#fff;color:#16131a;border:1px solid #e7e1e5;box-shadow:0 4px 14px #1b0b1212}.art{background:#f4e9ec}.product h3{color:#141116}.price{color:#c40020}.product .muted{color:#746d75}.field label{color:#5d5660}.field input,.field select,.field textarea{background:#fff;color:#17131a;border-color:#ddd5dc}.tab{background:#fff;color:#322b32;border-color:#ded6de}.tab.active{background:#c90020;color:#fff}.notice{background:#fff5f6;border-color:#efc4cb;color:#68101d}.success{background:#effaf3;border-color:#b8e5c8;color:#17683c}.danger{background:#fff0f0;border-color:#f1b8b8;color:#8c1010}.item{background:#fff;border-color:#e6dfe4;color:#17131a}.item small{color:#766f77}.footer{background:#050507;border-top:2px solid #b90020}.mobile{background:#050507;border-top:2px solid #c60020}.mobile a{color:#fff}.mobile b{color:#ff2441}
 @media(max-width:900px){.home-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.quick{grid-template-columns:repeat(3,minmax(0,1fr))}.ott-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.promo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.nav{padding:10px 13px}.logo{font-size:21px}.navlinks{display:none}.hero-main{min-height:225px;padding:18px;background-position:center}.hero h1{font-size:38px}.quick{grid-template-columns:repeat(3,minmax(0,1fr))}.quick a{font-size:10px}.home-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.home-tile{font-size:10px;border-radius:12px}.home-tile span{padding:6px 2px}.promo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.promo-card,.promo-card img{min-height:100px}.ott-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.ott-tile{padding:9px 3px;font-size:10px}.ott-tile b{width:40px;height:38px;font-size:18px}.catalog-layout{grid-template-columns:1fr}.category-rail{background:#fff}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:11px}.product{padding:0}}
+
+/* Screenshot-led Vynox Store UI refresh */
+:root{--bg:#f7f6f7;--ink:#111;--cyan:#d10b25;--muted:#716b72;--line:#e7e0e3;--card:#fff}
+body{background:#f7f6f7;color:#111;background-image:repeating-linear-gradient(128deg,transparent 0 92px,rgba(120,105,110,.045) 93px,transparent 96px 190px),repeating-linear-gradient(28deg,transparent 0 145px,rgba(120,105,110,.035) 146px,transparent 150px 290px)}
+.top{background:linear-gradient(90deg,#a90018,#f20c2d,#a90018);color:#fff;font-weight:850;letter-spacing:0;padding:9px 12px;font-size:12px}
+header{background:#050505;border-bottom:2px solid #e20d2b;box-shadow:0 4px 18px #0002}
+.nav{max-width:1440px;padding:10px 18px;min-height:66px}
+.logo{font-size:25px;letter-spacing:.04em;color:#fff}.logo i{color:#f11635}
+.navlinks{gap:18px}.navlinks a{color:#fff;font-weight:850}
+#navUser{display:none}.nav .row{gap:9px}
+#authNav{border-radius:30px;padding:10px 18px}
+.hero-main{min-height:255px;border-radius:18px;background-image:linear-gradient(90deg,#090308c9 0%,#09030865 48%,#09030805 100%),url('/assets/banners/home-hero.svg');background-position:center;background-size:cover;padding:28px}
+.hero h1{font-size:clamp(36px,5vw,60px);font-weight:1000;letter-spacing:-.04em}
+.hero .eyebrow{color:#ffd1d8}.hero p{font-weight:700;text-shadow:0 1px 8px #000}
+.hero .btn{border-radius:30px}
+.section{margin-top:25px}.head h2{font-size:20px;font-weight:1000;letter-spacing:-.02em}
+.head .btn{border:0;background:transparent;color:#c90020;padding:5px;font-weight:950}
+.quick a{min-height:82px}.quick b{font-size:22px;color:#c90020;background:#fff0f2}
+.home-grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
+.home-tile{border-radius:15px;box-shadow:0 4px 14px #1b10101a}.home-tile img{aspect-ratio:1/1;object-fit:cover}
+.promo-grid{gap:10px}.promo-card{border-radius:16px;box-shadow:0 4px 15px #1b10101c}.promo-card span{background:#080608e8;border:1px solid #ff334d}
+.ott-tile{box-shadow:0 3px 12px #15091012}
+.catalog-layout{gap:12px}.category-rail{border-radius:16px}.category-rail button.active{background:linear-gradient(120deg,#fa1835,#b9001d)}
+.catalog-tools input{border-radius:12px}.product{border-radius:16px;box-shadow:0 4px 14px #170c1218}.product .body{padding:13px}.product h3{font-size:14px;font-weight:950}.price{color:#c90020;font-size:19px}
+.card{border-radius:16px;box-shadow:0 4px 16px #170c1210}
+.tab{border-radius:13px;font-weight:900}.tab.active{background:linear-gradient(120deg,#f61936,#b6001b);border-color:#c90020;box-shadow:0 4px 12px #c900202b}
+#adminSection .head{background:#050505;color:#fff;padding:18px;border-radius:16px;border:1px solid #d20b28}
+#adminSection .head h2,#adminSection .head .muted{color:#fff}
+#adminSection .panel>.card,#adminSection .panel .card{border:1px solid #e8dfe3}
+#adminSection .panel h3{font-weight:950}
+.field input,.field select,.field textarea{border-radius:11px}
+.btn{border-radius:12px;font-weight:900}.btn.dark,.btn.red{background:linear-gradient(120deg,#fa1734,#b5001c);box-shadow:0 4px 14px #c600202e}
+.notice{border-radius:13px}
+.mobile{background:#050505;border-top:2px solid #d20b28;box-shadow:0 -5px 22px #0002;padding-top:8px}
+.mobile a{color:#fff;font-weight:850}.mobile a:focus,.mobile a:hover{color:#ff304c}
+.mobile b{color:#fff}
+.footer{background:#050505;border-top:2px solid #d20b28}
+@media(max-width:900px){.home-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.quick{grid-template-columns:repeat(3,minmax(0,1fr))}.promo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+ body{padding-bottom:72px}
+ .top{font-size:11px;padding:8px 5px}
+ .nav{min-height:62px;padding:8px 12px}.logo{font-size:21px}
+ .nav .row{gap:6px}#authNav{font-size:10px;padding:8px 10px}
+ main{padding:12px 10px 100px}
+ .hero-main{min-height:225px;padding:18px;border-radius:16px;background-position:center}
+ .hero h1{font-size:36px;line-height:1}
+ .quick{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ .quick a{min-height:74px;padding:9px 4px;border-radius:14px}
+ .home-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ .home-tile{border-radius:12px;font-size:10px}
+ .promo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .promo-card,.promo-card img{min-height:102px}
+ .ott-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ .ott-tile{border-radius:12px}
+ .head h2{font-size:17px}
+ .catalog-layout{grid-template-columns:1fr}
+ .category-rail{display:flex;overflow-x:auto;gap:5px;padding:7px}
+ .category-rail button{flex:0 0 auto;padding:9px 11px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .product .body{padding:10px}
+ .mobile{display:flex;justify-content:space-around;gap:0}
+ .mobile a{font-size:9px;min-width:0;flex:1}
+ .mobile b{font-size:18px}
+}
+
 </style></head><body>
 <div class="top">📣 🔥 Welcome to Vynox Store — Your Ultimate Gaming Marketplace!　 |　 5%+ Discount on All Top-Ups　›</div><header><nav class="nav"><a class="logo" href="#"><span style="color:#f01432;font-size:30px">ᐯ</span> VYNOX <i>STORE</i></a><div class="navlinks"><a href="#catalog">Games</a><a href="#account">My account</a><a href="#support">Support</a></div><div class="row"><span id="navUser" class="muted">Guest</span><button id="authNav" class="btn dark">Sign in</button></div></nav></header>
 <main>
